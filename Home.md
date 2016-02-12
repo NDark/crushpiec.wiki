@@ -48,6 +48,6 @@
    - Attribute Data. (done)
    - Integrate Battle Flow. (done)
    - Actor State/Manager/Animation (Defend action)
-   - Fx Manager.
+   - Fx Manager.(Breakable Part, Slash effect, Blood effect, Defend effect)
    - Buff. (pending)
    - Strategy for Attack and Defense.
