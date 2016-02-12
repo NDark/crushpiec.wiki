@@ -14,8 +14,10 @@ Welcome to the crushpiec wiki!
 ## 2016.2.12 
 
 1. Basic GUI Flow
-1. 1. 1. Attack()
-1. 1. 1. Defend()
+    1. Attack()
+    1. Defend()
+    1. DummyBattlePlay
+    1. DummyServer
 1. Basic Battle Flow
 1. To Do List for Battle
    - attribute data
