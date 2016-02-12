@@ -23,9 +23,9 @@
     1. DummyServer
 1. Basic Battle Flow
 
-![Battle and GUI first merge](http://imgur.com/qibPAmN)
-![The end of 2nd day](http://imgur.com/71PTfqp)
-![Title scene](http://imgur.com/i3Ywftu)
+![Battle and GUI first merge](http://imgur.com/qibPAmN.jpg)
+![The end of 2nd day](http://imgur.com/71PTfqp.jpg)
+![Title scene](http://imgur.com/i3Ywftu.jpg)
 
 ## 2016.2.13 ???
 
