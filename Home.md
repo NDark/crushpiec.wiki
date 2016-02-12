@@ -47,7 +47,7 @@
 1. To Do List for Battle
    - Attribute Data. (done)
    - Integrate Battle Flow. (done)
-   - Actor State/Manager/Animation (done)
+   - Actor State/Manager/Animation (Defend action)
    - Fx Manager.
    - Buff. (pending)
    - Strategy for Attack and Defense.
