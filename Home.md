@@ -26,8 +26,8 @@ Welcome to the crushpiec wiki!
 
 1. Set platform information and test on devices like iOS and android.
 1. Modify GUI flow to make user experience more smooth.
-1. Add Title Scene for this game.
-    1. Add Version display
+1. Add Title Scene for this game. (done)
+    1. Add Version display. (done)
 1. Random order for defend zone options.
 1. Make a document table for questions and answers.
 1. Make a server.
