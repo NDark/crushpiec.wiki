@@ -22,6 +22,10 @@ Welcome to the crushpiec wiki!
 
 # To Do List
 
+1. Set platform information and test on iOS and android.
+1. Modify GUI flow to make user experience more smooth.
+1. Add Title Scene for this game.
+    1. Add Version display
 1. To Do List for Battle
    - attribute data
    - integrate battle flow
