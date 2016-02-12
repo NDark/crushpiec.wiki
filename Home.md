@@ -17,5 +17,5 @@ Welcome to the crushpiec wiki!
 1. 1. 1. Attack()
 1. 1. 1. Defend()
 1. Basic Battle Flow
-
+1. Task for Battle
 
