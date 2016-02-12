@@ -19,6 +19,9 @@ Welcome to the crushpiec wiki!
     1. DummyBattlePlay
     1. DummyServer
 1. Basic Battle Flow
+
+# To Do List
+
 1. To Do List for Battle
    - attribute data
    - integrate battle flow
