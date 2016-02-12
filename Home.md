@@ -17,5 +17,9 @@ Welcome to the crushpiec wiki!
 1. 1. 1. Attack()
 1. 1. 1. Defend()
 1. Basic Battle Flow
-1. Task for Battle
-
+1. To Do List for Battle
+   - attribute data
+   - integrate battle flow
+   - actor state/manager/animation
+   - fx manager
+   - buff
