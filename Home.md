@@ -24,7 +24,7 @@ Welcome to the crushpiec wiki!
 
 # To Do List
 
-1. Set platform information and test on iOS and android.
+1. Set platform information and test on devices like iOS and android.
 1. Modify GUI flow to make user experience more smooth.
 1. Add Title Scene for this game.
     1. Add Version display
