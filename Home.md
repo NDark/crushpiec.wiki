@@ -28,7 +28,9 @@ Welcome to the crushpiec wiki!
 1. Modify GUI flow to make user experience more smooth.
 1. Add Title Scene for this game.
     1. Add Version display
-1. random order for defend zone options.
+1. Random order for defend zone options.
+1. Make a table for questions and answers.
+1. Make a server.
 1. To Do List for Battle
    - attribute data
    - integrate battle flow
