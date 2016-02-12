@@ -32,6 +32,7 @@ Welcome to the crushpiec wiki!
 1. Make a document table for questions and answers.
 1. Make a server.
 1. Make a win/lose animation, and initialize for a new round.
+1. Add a animation before Title.
 1. To Do List for Battle
    - attribute data
    - integrate battle flow
