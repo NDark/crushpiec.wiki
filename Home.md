@@ -2,6 +2,8 @@
 
 # Crush Piec (央文的進擊)
 
+1. Github Wiki: https://github.com/NDark/crushpiec/wiki/
+
 # Reference:
 
 1. Battle Isle: https://en.wikipedia.org/wiki/Battle_Isle
