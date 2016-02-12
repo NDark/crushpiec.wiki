@@ -45,8 +45,9 @@
 1. HP GUI animation.
 1. Damage effect.
 1. To Do List for Battle
-   - attribute data
-   - integrate battle flow
-   - actor state/manager/animation
-   - fx manager
-   - buff
+   - Attribute Data. (done)
+   - Integrate Battle Flow. (done)
+   - Actor State/Manager/Animation (done)
+   - Fx Manager.
+   - Buff. (pending)
+   - Strategy for Attack and Defense.
