@@ -1,4 +1,6 @@
-Welcome to the crushpiec wiki!
+
+
+# Crush Piec (央文的進擊)
 
 # Reference:
 
@@ -6,6 +8,7 @@ Welcome to the crushpiec wiki!
 1. Darkest Dungeon: https://en.wikipedia.org/wiki/Darkest_Dungeon
 1. Duolingo: https://www.duolingo.com/
 1. Space Qube: https://itunes.apple.com/us/app/space-qube/id670674729?mt=8
+
 
 # Develop log
 
@@ -19,6 +22,10 @@ Welcome to the crushpiec wiki!
     1. DummyBattlePlay
     1. DummyServer
 1. Basic Battle Flow
+
+![Battle and GUI first merge](http://imgur.com/qibPAmN)
+![The end of 2nd day](http://imgur.com/71PTfqp)
+![Title scene](http://imgur.com/i3Ywftu)
 
 ## 2016.2.13 ???
 
