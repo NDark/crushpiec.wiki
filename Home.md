@@ -14,6 +14,8 @@ Welcome to the crushpiec wiki!
 ## 2016.2.12 
 
 1. Basic GUI Flow
+1.1. Attack()
+1.1. Defend()
 1. Basic Battle Flow
 
 
