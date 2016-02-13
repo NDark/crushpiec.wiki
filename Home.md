@@ -10,6 +10,12 @@
 1. Darkest Dungeon: https://en.wikipedia.org/wiki/Darkest_Dungeon
 1. Duolingo: https://www.duolingo.com/
 1. Space Qube: https://itunes.apple.com/us/app/space-qube/id670674729?mt=8
+1. Google Translation: https://translate.google.com.tw/
+
+# Screenshot
+
+![The end of 3rd day](http://i.imgur.com/UHbmzau.jpg)
+![Title scene](http://i.imgur.com/htKuzIs.jpg)
 
 
 # Develop log
@@ -24,11 +30,6 @@
     1. DummyBattlePlay
     1. DummyServer
 1. Basic Battle Flow
-
-![Battle and GUI first merge](http://imgur.com/qibPAmN.jpg)
-![The end of 2nd day](http://imgur.com/71PTfqp.jpg)
-![Title scene](http://imgur.com/i3Ywftu.jpg)
-
 1. Add Title Scene for this game. (done)
     1. Add Version display. (done)
 1. Random order for defend zone options. (done)
