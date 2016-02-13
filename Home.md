@@ -14,8 +14,8 @@
 
 # Screenshot
 
-![The end of 3rd day](http://i.imgur.com/UHbmzau.jpg)
 ![Title scene](http://i.imgur.com/htKuzIs.jpg)
+![The end of 3rd day](http://i.imgur.com/UHbmzau.jpg)
 
 
 # Develop log
