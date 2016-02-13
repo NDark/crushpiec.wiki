@@ -1,6 +1,7 @@
-各位好，我是NDark，在2016露娜妞翼Game Jam活動中。我與同是遊戲開發者的 Der Kasaki 花了三個白天的時間做了這個以英文翻譯加像素風部位破壞為主題的小遊戲Prototype："Crush Piec央文的進擊"(PS.)，遊戲發想致敬：Battle Isle(狂島浴血)，Battle Isle，Duolingo，Space Qube，Google Translation。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
+各位好，我是NDark，在2016露娜妞翼Game Jam活動中。我與同是遊戲開發者的 Der Kasaki 花了三個白天的時間做了這個以英文翻譯加像素風部位破壞為主題的小遊戲Prototype："Crush Piec央文的進擊"(PS.)。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
 PS. 目前暫定的名稱是Crush Piec（念作Crush Piece without last e），央文的進擊（英沒有草字頭），因為被撞掉了。
+遊戲發想致敬：Battle Isle(狂島浴血)，Battle Isle，Duolingo，Space Qube，Google Translation。
 
 # Crush Piec (央文的進擊)
 
