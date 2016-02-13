@@ -29,25 +29,36 @@
 ![The end of 2nd day](http://imgur.com/71PTfqp.jpg)
 ![Title scene](http://imgur.com/i3Ywftu.jpg)
 
+1. Add Title Scene for this game. (done)
+    1. Add Version display. (done)
+1. Random order for defend zone options. (done)
+1. Battle
+   - Attribute Data. (done)
+   - Integrate Battle Flow. (done)
+
 ## 2016.2.13 ???
 
 # To Do List
 
 1. Set platform information and test on devices like iOS and android.
+    1. Android (done)
+    1. Buy a iOS connection line.
 1. Modify GUI flow to make user experience more smooth.
-1. Add Title Scene for this game. (done)
-    1. Add Version display. (done)
-1. Random order for defend zone options. (done)
-1. Make a document table for questions and answers.
-1. Make a server.
 1. Make a win/lose animation, and initialize for a new round.
 1. Add a animation before Title.
-1. HP GUI animation.
+1. HP GUI animation. 
 1. Damage effect.
 1. To Do List for Battle
-   - Attribute Data. (done)
-   - Integrate Battle Flow. (done)
    - Actor State/Manager/Animation (Defend action)
    - Fx Manager.(Breakable Part, Slash effect, Blood effect, Defend effect)
    - Buff. (pending)
    - Strategy for Attack and Defense.
+
+## Optional
+
+1. Make a document table for questions and answers.
+1. Make a server.
+1. To Do List for Battle
+   - Buff.
+
+
