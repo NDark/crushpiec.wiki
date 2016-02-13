@@ -43,10 +43,10 @@
 1. Set platform information and test on devices like iOS and android.
     1. Android (done)
     1. Buy a iOS connection line.
-1. Modify GUI flow to make user experience more smooth.
-1. Make a win/lose animation, and initialize for a new round.
-1. Add a animation before Title.
-1. HP GUI animation. 
+1. Modify GUI flow to make user experience more smooth. (done)
+1. Make a win/lose animation, and initialize for a new round. (done)
+1. Add a animation before Title. (done)
+1. HP GUI animation.  (done)
 1. Damage effect.
 1. To Do List for Battle
    - Actor State/Manager/Animation (Defend action)
