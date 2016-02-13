@@ -38,24 +38,23 @@
 
 ## 2016.2.13 
 
-# GUI and animation
-# Battle play
-
-# To Do List
-
 1. Set platform information and test on devices like iOS and android.
     1. Android (done)
-    1. Buy a iOS connection line. (done)
+    1. Buy a iOS connection line. (done)1. Battle play
 1. Modify GUI flow to make user experience more smooth. (done)
 1. Make a win/lose animation, and initialize for a new round. (done)
 1. Add a animation before Title. (done)
 1. HP GUI animation.  (done)
-1. Damage effect.
+1. When input attack, the gui should show the question at the top, and return when finished. (done.)
 1. To Do List for Battle
    - Actor State/Manager/Animation (done.)
    - Fx Manager.(done Breakable Part)(pending Slash effect, Blood effect, Defend effect)
    - Strategy for Attack and Defense. (done.)
-1. When input attack, the gui should show the question at the top, and return when finished. (done.)
+
+
+
+# To Do List
+
 1. Add screenshot to instruction gui.
 1. Add icon of this app.
 1. More simple answers.
@@ -63,6 +62,7 @@
 
 ## Optional
 
+1. Damage effect.
 1. Make a document table for questions and answers.
 1. Make a server.
 1. To Do List for Battle
