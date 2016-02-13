@@ -1,4 +1,4 @@
-各位好，我是NDark，在2016露娜妞翼Game Jam活動中。我與同是遊戲開發者的 Der Kasaki 花了三個白天的時間做了這個以英文翻譯加像素風部位破壞為主題的小遊戲Prototype："Crush Piec央文的進擊"(PS.)。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
+各位好，我們是 Der Kasaki 及 NDark，在2016露娜妞翼Game Jam活動中。我們這一組（其實也是唯一的一組XD）花了三個白天的時間做了這個以"英文翻譯"加"像素風部位破壞"為主題的小遊戲Prototype："Crush Piec央文的進擊"(PS.)。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
 PS. 目前暫定的名稱是Crush Piec（念作Crush Piece without last e），央文的進擊（英沒有草字頭），因為被撞掉了。
 
