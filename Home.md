@@ -59,7 +59,7 @@
 1. Add screenshot to instruction gui.
 1. Add icon of this app.
 1. More simple answers.
-
+1. Fix second victory gui error.
 
 ## Optional
 
