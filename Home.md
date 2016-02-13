@@ -57,6 +57,7 @@
    - Strategy for Attack and Defense. (done.)
 1. When input attack, the gui should show the question at the top, and return when finished. (done.)
 1. Add screenshot to instruction gui.
+1. Add icon of this app.
 
 ## Optional
 
