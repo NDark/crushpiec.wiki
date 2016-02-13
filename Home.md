@@ -59,6 +59,7 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
    - Fx Manager.(done Breakable Part)(pending Slash effect, Blood effect, Defend effect)
    - Strategy for Attack and Defense. (done.)
 
+### development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
 
 
 # To Do List
