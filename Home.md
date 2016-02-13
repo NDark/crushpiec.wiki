@@ -55,7 +55,7 @@
    - Actor State/Manager/Animation (Defend action)
    - Fx Manager.(done Breakable Part)(pending Slash effect, Blood effect, Defend effect)
    - Buff. (pending)
-   - Strategy for Attack and Defense.
+   - Strategy for Attack and Defense. (done.)
 
 ## Optional
 
