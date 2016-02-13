@@ -1,8 +1,10 @@
+各位好，我是NDark，在2016露娜妞翼Game Jam活動中。我與同是遊戲開發者的 Der Kasaki 花了三個白天的時間做了這個以英文翻譯為主題的小遊戲Prototype："Crush Piec央文的進擊"(暫)，遊戲發想致敬：Battle Isle(狂島浴血)，Battle Isle，Duolingo，Space Qube，Google Translation。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
 
 # Crush Piec (央文的進擊)
 
 1. Github Wiki: https://github.com/NDark/crushpiec/wiki/
+1. Github: https://github.com/NDark/crushpiec
 
 # Reference:
 
@@ -58,7 +60,7 @@
 
 1. Add screenshot to instruction gui. (done)
 1. Add icon of this app. (done)
-1. More simple answers.
+1. More simple answers. (done)
 1. Fix second victory gui error. (done)
 
 ## Optional
