@@ -53,7 +53,7 @@
 1. Damage effect.
 1. To Do List for Battle
    - Actor State/Manager/Animation (Defend action)
-   - Fx Manager.(Breakable Part, Slash effect, Blood effect, Defend effect)
+   - Fx Manager.(done Breakable Part)(pending Slash effect, Blood effect, Defend effect)
    - Buff. (pending)
    - Strategy for Attack and Defense.
 
