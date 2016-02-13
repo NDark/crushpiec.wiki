@@ -2,7 +2,7 @@
 
 PS. 目前暫定的名稱是Crush Piec（念作Crush Piece without last e），央文的進擊（英沒有草字頭），因為被撞掉了。
 
-PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Battle Isle，Duolingo，Space Qube，Google Translation。
+PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo，Space Qube，Google Translation。
 
 # Crush Piec (央文的進擊)
 
