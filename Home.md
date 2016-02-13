@@ -36,7 +36,10 @@
    - Attribute Data. (done)
    - Integrate Battle Flow. (done)
 
-## 2016.2.13 ???
+## 2016.2.13 
+
+# GUI and animation
+# Battle play
 
 # To Do List
 
