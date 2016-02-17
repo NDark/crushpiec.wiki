@@ -84,5 +84,5 @@ Special thanks Vincent Kwa and Eager Huang for giving us some advise.
 1. For side view in battle, it can add more information in, such as equip for main character, make hero looks cooler.
 1. Notice that enemy or character side in platformer game (character at right side in Japan-style game.)  
 1. Lots of different way to modify attack system.
-https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
-https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
+   - https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
+   - https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
