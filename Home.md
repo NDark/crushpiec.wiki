@@ -79,7 +79,7 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 
 ## Feedback
 
-Special thanks Vincent Kwa and Eager Huang for giving us some advise.
+1. Special thanks Vincent Kwa and Eager Huang for giving us some advise.
 1. For add more excitement, try to add time-relate system in battle(eg. atb-system)
 1. For side view in battle, it can add more information in, such as equip for main character, make hero looks cooler.
 1. Notice that enemy or character side in platformer game (character at right side in Japan-style game.)  
