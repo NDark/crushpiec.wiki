@@ -1,3 +1,21 @@
+Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Lunar New Year Game Jam 2016. It's about "English Translation" and "Pixel Style Destruction", called "Crush Piec" (reading as crush piece without last e)。
+
+We have screenshots at the end, also release apk here, and we open source our project at Github: https://github.com/NDark/crushpiec .
+
+If you have any ideas about it, feel free to connect and reply.
+
+development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
+
+ScreenShots:
+http://i.imgur.com/htKuzIs.jpg
+http://i.imgur.com/UHbmzau.jpg
+
+Reference: Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo，Space Qube，Google Translation。
+
+
+***
+
+
 各位好，我們是 Der Kasaki 及 NDark，在2016露娜妞翼Game Jam活動中。我們這一組（其實也是唯一的一組XD）花了二十四個小時（三個白天）的時間做了這個以"英文翻譯"加"像素風部位破壞"為主題的小遊戲Prototype："Crush Piec央文的進擊"[PS1.]。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
 development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
