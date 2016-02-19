@@ -80,14 +80,13 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 ### development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
 
 
-# To Do List
-
 1. Add screenshot to instruction gui. (done)
 1. Add icon of this app. (done)
 1. More simple answers. (done)
 1. Fix second victory gui error. (done)
 
-## Optional
+# To Do List
+
 
 1. Damage effect.
 1. Make a document table for questions and answers.
