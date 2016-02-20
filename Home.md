@@ -93,6 +93,7 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 1. Make a server.
 1. To Do List for Battle
    - Buff.
+1. Think about how to interact with attacker and defender (another roll)
 
 ## Feedback
 
