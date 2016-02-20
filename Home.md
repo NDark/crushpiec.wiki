@@ -80,6 +80,8 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 ### development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
 
 
+***
+
 1. Add screenshot to instruction gui. (done)
 1. Add icon of this app. (done)
 1. More simple answers. (done)
@@ -104,3 +106,4 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 1. Lots of different way to modify attack system.
    - https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
    - https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
+
