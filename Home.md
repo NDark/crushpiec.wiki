@@ -54,73 +54,25 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 
 # Screenshot
 
-![Title scene](http://i.imgur.com/htKuzIs.jpg)
-![The end of 3rd day](http://i.imgur.com/UHbmzau.jpg)
+![Title scene]()
+![The end of 3rd day]()
 
 
 # Develop log
 
-## 2016.2.11 : Brain storming
+## 2016.10.08 : Brain storming
 
-## 2016.2.12 
+## 2016.10.09 
 
-1. Basic GUI Flow
-    1. Attack()
-    1. Defend()
-    1. DummyBattlePlay
-    1. DummyServer
-1. Basic Battle Flow
-1. Add Title Scene for this game. (done)
-    1. Add Version display. (done)
-1. Random order for defend zone options. (done)
-1. Battle
-   - Attribute Data. (done)
-   - Integrate Battle Flow. (done)
+1. Models creating.
+1. UI creating.
 
-## 2016.2.13 
-
-1. Set platform information and test on devices like iOS and android.
-    1. Android (done)
-    1. Buy a iOS connection line. (done)1. Battle play
-1. Modify GUI flow to make user experience more smooth. (done)
-1. Make a win/lose animation, and initialize for a new round. (done)
-1. Add a animation before Title. (done)
-1. HP GUI animation.  (done)
-1. When input attack, the gui should show the question at the top, and return when finished. (done.)
-1. To Do List for Battle
-   - Actor State/Manager/Animation (done.)
-   - Fx Manager.(done Breakable Part)(pending Slash effect, Blood effect, Defend effect)
-   - Strategy for Attack and Defense. (done.)
-
-### development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDUUxxbklCeUpBQzQ/view
-
-
-***
-
-1. Add screenshot to instruction gui. (done)
-1. Add icon of this app. (done)
-1. More simple answers. (done)
-1. Fix second victory gui error. (done)
+## 2016.10.10
 
 # To Do List
 
 
-1. Damage effect.
-1. Make a document table for questions and answers.
-1. Make a server.
-1. To Do List for Battle
-   - Buff.
-1. Think about how to interact with attacker and defender (another roll)
-
 ## Feedback
-
-1. Special thanks Vincent Kwa and Eager Huang for giving us some advise.
-1. For add more excitement, try to add time-relate system in battle(eg. atb-system)
-1. For side view in battle, it can add more information in, such as equip for main character, make hero looks cooler.
-1. Notice that enemy or character side in platformer game (character at right side in Japan-style game.)  
-1. Lots of different way to modify attack system.
-   - https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
-   - https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
 
 # Lunar New Year Game Jam 2016
 
