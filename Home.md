@@ -7,7 +7,7 @@
 1. Modify Title page (text) to fit GetaPiece. (done)
 1. Deploy to mobile and test.
 1. Make another Chinese name for GetaPiece.
-1. Modify the promotion text
+1. Modify the promotion text. (done)
 
 
 ***
