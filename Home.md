@@ -12,6 +12,7 @@
 
 ***
 
+
 Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Lunar New Year Game Jam 2016. It's about "English Translation" and "Pixel Style Destruction", called "Crush Piec" (reading as crush piece without last e)。
 
 We have screenshots at the end, also release apk here, and we open source our project at Github: https://github.com/NDark/crushpiec .
@@ -120,3 +121,8 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 1. Lots of different way to modify attack system.
    - https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
    - https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
+
+# Lunar New Year Game Jam 2016
+
+[Lunar New Year Game Jam 2016](https://github.com/NDark/crushpiec/wiki/Lunar-New-Year-Game-Jam-2016)
+
