@@ -1,9 +1,9 @@
 # ToDoList
 
 1. Light problem when copy the battle node to another scene.
-1. Start battle procedure and wait for the end of animation.
+1. Start battle procedure and wait for the end of animation. (ing)
 1. Add HitPoint UI link to data. (done)
-1. Add BattleEvent system.
+1. Add BattleEvent system. (ing)
 1. Modify Title page (text) to fit GetaPiece. (done)
 1. Deploy to mobile and test.
 1. Make another Chinese name for GetaPiece.
