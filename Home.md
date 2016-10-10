@@ -10,7 +10,7 @@
 1. Change back to the form at the end. (done)
 1. Boss AI System and energy update. (done)
 1. Make another Chinese name for GetaPiece.
-    1. 
+    1. 分進不合擊
 
 1. Light problem when copy the battle node to another scene. 
 1. Deploy to mobile and test.
