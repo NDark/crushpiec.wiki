@@ -11,6 +11,7 @@
 1. SpeedUp animation, skip non-attack operation.
 1. Defense succeed bonus.
 1. Being attacked/Defense succeed animation.
+1. Boss attack first.
 
 ***
 
