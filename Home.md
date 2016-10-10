@@ -2,9 +2,9 @@
 
 1. Light problem when copy the battle node to another scene.
 1. Start battle procedure and wait for the end of animation.
-1. Add HitPoint UI link to data.
+1. Add HitPoint UI link to data. (done)
 1. Add BattleEvent system.
-1. Modify Title page (text) to fit GetaPiece.
+1. Modify Title page (text) to fit GetaPiece. (done)
 1. Deploy to mobile and test.
 1. Make another Chinese name for GetaPiece.
 1. Modify the promotion text
@@ -120,4 +120,3 @@ PS2. 遊戲發想致敬：Battle Isle(狂島浴血)，Darkest Dungeon，Duolingo
 1. Lots of different way to modify attack system.
    - https://www.youtube.com/watch?v=q42_VmtHI8o (sudoku)
    - https://www.youtube.com/watch?v=ITAuIf05ck4 (match-game-like)
-
