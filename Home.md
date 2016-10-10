@@ -12,11 +12,11 @@
 1. Boss attack first.
 1. Defense succeed animation.
 1. skip non-attack operation.
-1. Test PowerAttack 
+1. Test PowerAttack (done)
 1. PowerAttack icon (done)
-1. Energy Refill icon / Defend Succeed Icon
+1. Energy Refill icon / Defend Succeed Icon (done)
 1. App icon.
-
+1. Tutorial description
 ***
 
 
