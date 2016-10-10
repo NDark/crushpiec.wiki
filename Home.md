@@ -1,7 +1,7 @@
 # ToDoList
 
 1. Light problem when copy the battle node to another scene.
-1. Start battle procedure and wait for the end of animation. (ing)
+1. Start battle procedure and wait for the end of animation. (done)
 1. Add HitPoint UI link to data. (done)
 1. Add BattleEvent system. (ing)
 1. Modify Title page (text) to fit GetaPiece. (done)
@@ -10,7 +10,7 @@
 1. Modify the promotion text. (done)
 1. SpeedUp animation, skip non-attack operation.
 1. Defense succeed bonus.
-
+1. Being attacked/Defense succeed animation.
 
 ***
 
