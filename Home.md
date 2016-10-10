@@ -12,6 +12,7 @@
 1. Defense succeed bonus.
 1. Being attacked/Defense succeed animation.
 1. Boss attack first.
+1. Boss AI System.
 
 ***
 
