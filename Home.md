@@ -55,7 +55,9 @@ PS2. 遊戲發想致敬：Qubot，Crush Piec (央文的進擊)。
 
 # Develop log
 
-## 2016.10.08 : Brain storming
+## 2016.10.08
+
+Brain storming
 
 ## 2016.10.09 
 
