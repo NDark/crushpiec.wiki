@@ -13,7 +13,8 @@
 1. Defense succeed animation.
 1. skip non-attack operation.
 1. Test PowerAttack 
-1. PowerAttack icon / Energy Refill icon / Defend Succeed Icon
+1. PowerAttack icon (done)
+1. Energy Refill icon / Defend Succeed Icon
 1. App icon.
 
 ***
