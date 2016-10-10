@@ -1,3 +1,13 @@
+h1. ToDoList
+
+1. Light problem when copy the battle node to another scene.
+1. Start battle procedure and wait for the end of animation.
+1. Modify Title page (text) to fit GetaPiece.
+1. Deploy to mobile and test.
+1. Make another Chinese name for GetaPiece.
+1. Modify the promotion text
+
+
 Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Lunar New Year Game Jam 2016. It's about "English Translation" and "Pixel Style Destruction", called "Crush Piec" (reading as crush piece without last e)。
 
 We have screenshots at the end, also release apk here, and we open source our project at Github: https://github.com/NDark/crushpiec .
