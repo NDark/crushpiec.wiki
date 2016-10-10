@@ -9,11 +9,11 @@
 1. Make another Chinese name for GetaPiece.
 1. Modify the promotion text. (done)
 1. SpeedUp animation, skip non-attack operation.
-1. Defense succeed bonus.
+1. Defense succeed bonus energy. (done)
 1. Being attacked/Defense succeed animation.
 1. Boss attack first.
-1. Boss AI System and energy update.
-1. Test PowerAttack
+1. Boss AI System and energy update. (done)
+1. Test PowerAttack / PowerAttack icon / Energy Refill icon / Defend Succeed Icon
 
 ***
 
