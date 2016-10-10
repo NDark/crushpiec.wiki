@@ -8,6 +8,8 @@
 1. Deploy to mobile and test.
 1. Make another Chinese name for GetaPiece.
 1. Modify the promotion text. (done)
+1. SpeedUp animation, skip non-attack operation.
+1. Defense succeed bonus.
 
 
 ***
