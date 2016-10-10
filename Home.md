@@ -1,19 +1,11 @@
 # ToDoList
 
-1. Start battle procedure and wait for the end of animation. (done)
-1. Add HitPoint UI link to data. (done)
-1. Modify Title page (text) to fit GetaPiece. (done)
-1. Modify the promotion text. (done)
-1. SpeedUp animation (done)
-1. Defense succeed bonus energy. (done)
-1. Being attacked animation. (done)
-1. Change back to the form at the end. (done)
-1. Boss AI System and energy update. (done)
-1. Make another Chinese name for GetaPiece. (done)
-    1. 分進不合擊
-    2. 蓋特三路
-    3. 給他三路
 
+
+1. Make another Chinese name for GetaPiece.
+    1. 分進不合擊
+    1. 蓋特三路
+    1. 給他三路
 1. Light problem when copy the battle node to another scene. 
 1. Deploy to mobile and test.
 1. Add BattleEvent system. (ing)
@@ -79,6 +71,17 @@ Brain storming
 1. UI creating.
 
 ## 2016.10.10
+
+1. Start battle procedure and wait for the end of animation. (done)
+1. Add HitPoint UI link to data. (done)
+1. Modify Title page (text) to fit GetaPiece. (done)
+1. Modify the promotion text. (done)
+1. SpeedUp animation (done)
+1. Defense succeed bonus energy. (done)
+1. Being attacked animation. (done)
+1. Change back to the form at the end. (done)
+1. Boss AI System and energy update. (done)
+
 
 # To Do List
 
