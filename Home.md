@@ -6,21 +6,18 @@
     1. 分進不合擊
     1. 蓋特三路
     1. 給他三路
-1. Light problem when copy the battle node to another scene. 
-1. Deploy to mobile and test.
 1. Add BattleEvent system. (ing)
 1. Boss attack first.
 1. Defense succeed animation.
 1. skip non-attack operation.
-1. Test PowerAttack (done)
-1. PowerAttack icon (done)
-1. Energy Refill icon / Defend Succeed Icon (done)
 1. App icon.
 1. Tutorial description
+1. Deploy to mobile and test.
+
 ***
 
 
-Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Zwei Zehnen Game Jam 2016. It's about "Three times rock, paper, scissors" and "Pixel Style", called "Geta Piece (蓋特三路：給他屁死)"。
+Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Zwei Zehnen Game Jam 2016. It's about "Three times rock, paper, scissors" and "Pixel Style", called "Geta Piece (分進不合擊)"。
 
 We had screenshots at the end, also released apk here, and we open-source our project at Github: https://github.com/NDark/crushpiec .
 
@@ -37,11 +34,11 @@ Reference: Qubot，Crush Piec (央文的進擊)。
 ***
 
 
-各位好，我們是 Der Kasaki 及 NDark，在 2016 ZZ Game Jam （Zwei Zehnen Game Jam，雙十 Game Jam）活動中。我們這一組（其實也是唯一的一組XD）花了二十個小時（三個白天）的時間做了這個以"三次猜拳"加"像素風變形"為主題的小遊戲 Prototype："Geta Piece (蓋特三路：給他屁死)"[PS1.]。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
+各位好，我們是 Der Kasaki 及 NDark，在 2016 ZZ Game Jam （Zwei Zehnen Game Jam，雙十 Game Jam）活動中。我們這一組（其實也是唯一的一組XD）花了二十個小時（三個白天）的時間做了這個以"三次猜拳"加"像素風變形"為主題的小遊戲 Prototype："Geta Piece (分進不合擊)"[PS1.]。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
 development apk download link: 
 
-PS1. 目前暫定的名稱是 Geta Piece (蓋特三路：給他屁死)。
+PS1. 目前暫定的名稱是 Geta Piece (分進不合擊)。
 
 PS2. 遊戲發想致敬：Qubot，Crush Piec (央文的進擊)。
 
@@ -82,7 +79,10 @@ Brain storming
 1. Being attacked animation. (done)
 1. Change back to the form at the end. (done)
 1. Boss AI System and energy update. (done)
-
+1. Test PowerAttack (done)
+1. PowerAttack icon (done)
+1. Energy Refill icon / Defend Succeed Icon (done)
+1. Light problem when copy the battle node to another scene. (done)
 
 # To Do List
 
