@@ -2,10 +2,6 @@
 
 
 
-1. Make another Chinese name for GetaPiece.
-    1. 分進不合擊
-    1. 蓋特三路
-    1. 給他三路
 1. Add BattleEvent system. (ing)
 1. Boss attack first.
 1. Defense succeed animation.
@@ -83,6 +79,13 @@ Brain storming
 1. PowerAttack icon (done)
 1. Energy Refill icon / Defend Succeed Icon (done)
 1. Light problem when copy the battle node to another scene. (done)
+1. Make another Chinese name for GetaPiece.
+    1. 分進不合擊
+    1. 蓋特三路
+    1. 給他三路
+
+
+## 2016.10.11
 
 # To Do List
 
