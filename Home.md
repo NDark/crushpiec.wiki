@@ -37,7 +37,7 @@ PS1. 目前暫定的名稱是 Geta Piece (分進不合擊)。
 
 PS2. 遊戲發想致敬：Qubot，Crush Piec (央文的進擊)。
 
-# Geta Piece (蓋特三路：給他屁死)
+# Geta Piece (分進不合擊)
 
 1. Github Wiki: https://github.com/NDark/crushpiec/wiki/
 1. Github: https://github.com/NDark/crushpiec
