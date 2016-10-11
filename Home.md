@@ -47,8 +47,8 @@ PS2. 遊戲發想致敬：Qubot，Crush Piec (央文的進擊)。
 
 # Screenshot
 
-![Title scene]()
-![The end of 3rd day]()
+![Title scene](http://i.imgur.com/kFkrRen.jpg)
+![The end of 4th day](http://i.imgur.com/po5PR0P.jpg)
 
 
 # Develop log
