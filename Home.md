@@ -6,8 +6,6 @@
 1. Boss attack first.
 1. Defense succeed animation.
 1. skip non-attack operation.
-1. App icon. (done)
-1. Tutorial description (done)
 1. Deploy to mobile and test. (done in android)
 
 ***
@@ -86,6 +84,9 @@ Brain storming
 
 
 ## 2016.10.11
+
+1. App icon. (done)
+1. Tutorial description (done)
 
 # To Do List
 
