@@ -6,9 +6,9 @@
 1. Boss attack first.
 1. Defense succeed animation.
 1. skip non-attack operation.
-1. App icon.
-1. Tutorial description
-1. Deploy to mobile and test.
+1. App icon. (done)
+1. Tutorial description (done)
+1. Deploy to mobile and test. (done in android)
 
 ***
 
