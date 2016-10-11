@@ -10,6 +10,7 @@
 
 ***
 
+![icon](http://i.imgur.com/G8A2Ndm.png)
 
 Hi all, I am NDark, I made a prototype game with my dear friend Der Kasaki in 3 days at Zwei Zehnen Game Jam 2016. It's about "Three times rock, paper, scissors" and "Pixel Style", called "Geta Piece (分進不合擊)"。
 
