@@ -16,7 +16,7 @@ We had screenshots at the end, also released apk here, and we open-source our pr
 
 If you have any ideas about it, feel free to comment.
 
-development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDVzFJaGJtRTN1cHM/view?usp=sharing
+development apk download link: https://drive.google.com/file/d/0B7kXgAPcvMWDN091OE9nQzNXMU0/view?usp=sharing
 
 ScreenShots:
 
@@ -29,7 +29,7 @@ Reference: Qubot，Crush Piec (央文的進擊)。
 
 各位好，我們是 Der Kasaki 及 NDark，在 2016 ZZ Game Jam （Zwei Zehnen Game Jam，雙十 Game Jam）活動中。我們這一組（其實也是唯一的一組XD）花了二十個小時（三個白天）的時間做了這個以"三次猜拳"加"像素風變形"為主題的小遊戲 Prototype："Geta Piece (分進不合擊)"[PS1.]。截圖如後。希望各位開發者可以不吝下載試玩，給我們一點意見。本專案同時開源在Github上：https://github.com/NDark/crushpiec
 
-apk 下載連結: https://drive.google.com/file/d/0B7kXgAPcvMWDVzFJaGJtRTN1cHM/view?usp=sharing
+apk 下載連結: https://drive.google.com/file/d/0B7kXgAPcvMWDN091OE9nQzNXMU0/view?usp=sharing
 
 PS1. 目前暫定的名稱是 Geta Piece (分進不合擊)。
 
