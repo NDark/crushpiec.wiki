@@ -1,7 +1,5 @@
 # ToDoList
 
-
-
 1. Add BattleEvent system. (ing)
 1. Boss attack first.
 1. Defense succeed animation.
@@ -88,6 +86,10 @@ Brain storming
 
 1. App icon. (done)
 1. Tutorial description (done)
+
+## 2016.10.12
+
+1. Add logo to Title page
 
 # To Do List
 
