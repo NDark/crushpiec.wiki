@@ -1,7 +1,7 @@
 # ToDoList
 
 1. Add BattleEvent system. (ing)
-1. Boss attack first.
+1. Boss attack first. (done)
 1. Defense succeed animation.
 1. skip non-attack operation.
 1. Deploy to mobile and test. (done in android)
