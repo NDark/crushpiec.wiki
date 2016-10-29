@@ -1,11 +1,9 @@
 # ToDoList
 
-1. Add BattleEvent system. (ing)
+1. Add BattleEvent system. 
 1. Defense succeed animation.
-1. Add a Morphing (of defense mode) state before battle.
+1. Add a Morphing (of defense mode) state before battle. (done)
 1. Deploy to mobile and test. (done in android)
-1. Boss attack first. (done)
-1. skip non-attack operation. (done)
 
 ***
 
@@ -93,6 +91,11 @@ Brain storming
 1. Add logo to Title page
 
 ## 20161023
+
+1. Boss attack first. (done)
+1. skip non-attack operation. (done)
+
+## 20161029
 
 # To Do List
 
