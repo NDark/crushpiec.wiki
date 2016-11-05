@@ -1,7 +1,7 @@
 # ToDoList
 
-1. Add BattleEvent system.  (done)
-1. Defense succeed animation. (done)
+
+1. Morphing color.
 1. Deploy to mobile and test. (done in android)
 
 ***
