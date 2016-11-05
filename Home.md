@@ -100,6 +100,9 @@ Brain storming
 
 ## 20161031
 
+1. Add BattleEvent system.  (done)
+1. Defense succeed animation. (done)
+
 # To Do List
 
 
