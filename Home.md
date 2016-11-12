@@ -1,8 +1,4 @@
-# ToDoList
 
-
-1. Morphing color.
-1. Deploy to mobile and test. (done in android)
 
 ***
 
@@ -103,8 +99,13 @@ Brain storming
 1. Add BattleEvent system.  (done)
 1. Defense succeed animation. (done)
 
+## 20161112 
+
+1. Morphing color. (done)
+
 # To Do List
 
+1. Deploy to mobile and test. (done in android)
 
 ## Feedback
 
