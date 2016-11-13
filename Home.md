@@ -106,6 +106,8 @@ Brain storming
 # To Do List
 
 1. Deploy to mobile and test. (done in android)
+1. Separate the animation of hited/block.
+1. Add morphing in between each phase of attack.
 
 ## Feedback
 
