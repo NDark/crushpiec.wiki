@@ -103,6 +103,10 @@ Brain storming
 
 1. Morphing color. (done)
 
+## 20161113
+
+1. de-bug....
+
 # To Do List
 
 1. Deploy to mobile and test. (done in android)
